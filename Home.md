@@ -7,7 +7,10 @@ primeiro crie um arquivo Java script e insira o seguinte código:
 
 <p id="demo">...</p>
 
+
 //adicione um evento de clique no botão 
+
+
 <button type="button"
 onclick="document.getElementById('demo').innerHTML = Date()">
 Click me to display Date and Time.</button>
